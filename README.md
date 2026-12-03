@@ -9,7 +9,7 @@
 --->
 Hi! I'm a computer science student at Georgia Tech.
 
-I enjoy working on data-driven applications, cutting-edge technology, robots, tech for social good, and building cool stuff at hackathons as well as the tech that helps make them happen :)
+I like building things, exploring new tech, robots and building cool stuff at hackathons as well as the tech behind them :)
 
 #
 [![Tech Stack](https://skillicons.dev/icons?i=cpp,java,py,kotlin,matlab,latex,react,flask,pytorch,tensorflow,opencv,ros,arduino,raspberrypi,git,cmake&theme=dark&perline=8)](https://skillicons.dev)
